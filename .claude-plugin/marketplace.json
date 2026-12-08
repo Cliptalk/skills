@@ -1,0 +1,18 @@
+{
+  "name": "cliptalk",
+  "owner": { "name": "Cliptalk", "email": "support@cliptalk.pro", "url": "https://www.cliptalk.pro" },
+  "description": "Free skills and plugins from Cliptalk for Claude and other agents: motion graphics, video and more.",
+  "plugins": [
+    {
+      "name": "cliptalk-motion-graphics",
+      "displayName": "Motion Graphics by Cliptalk",
+      "description": "Make motion graphics videos with code in the look of 64 viral Claude-made videos. One HTML file plays and scrubs in chat, checks itself frame by frame, and renders to MP4.",
+      "author": { "name": "Cliptalk" },
+      "category": "design",
+      "tags": ["motion-graphics", "video", "animation", "gsap", "kinetic-typography"],
+      "source": { "source": "url", "url": "https://github.com/Cliptalk/claude-motion-graphics.git" },
+      "homepage": "https://www.cliptalk.pro/claude-motion-graphics",
+      "license": "MIT"
+    }
+  ]
+}
